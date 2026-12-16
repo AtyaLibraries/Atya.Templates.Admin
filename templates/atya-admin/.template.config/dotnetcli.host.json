@@ -1,0 +1,8 @@
+{
+  "$schema": "http://json.schemastore.org/dotnetcli.host",
+  "symbolInfo": {
+    "tests": { "longName": "tests", "shortName": "" },
+    "atyaAdminVersion": { "longName": "atya-admin-version", "shortName": "" },
+    "skipRestore": { "longName": "skip-restore", "shortName": "" }
+  }
+}

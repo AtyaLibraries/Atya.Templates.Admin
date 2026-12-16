@@ -1,0 +1,14 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+.idea/
+*.user
+TestResults/
+publish/
+sql/
+
+# Secrets belong in user secrets or environment variables, never in the repository.
+.env
+.env.*
+*.pfx
+appsettings.*.local.json

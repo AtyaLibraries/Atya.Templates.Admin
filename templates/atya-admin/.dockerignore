@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+**/TestResults/
+**/.vs/
+**/.idea/
+**/*.user
+**/.env
+**/.env.*
+**/*.pfx
+.git/
+MyApp.Tests/
+publish/
+sql/
