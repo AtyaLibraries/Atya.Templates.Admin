@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0-preview.1 (not released yet)
+## 0.1.0-preview.1 (2026-12-25)
 
 First preview.
 
