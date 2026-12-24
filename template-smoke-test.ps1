@@ -159,11 +159,11 @@ function Test-App([string]$Path, [string]$Name, [bool]$Tests) {
         Assert-True ((Get-Content -Raw sql/projects.sql).Contains('CREATE TABLE projects.projects')) 'projects.sql does not create the table.'
 
         if ($Tests) {
-            if (Test-DockerForLinux) {
+            if ($env:TEST_POSTGRES -or (Test-DockerForLinux)) {
                 Invoke-Dotnet test --solution "$Name.slnx" -c Release --no-build
             }
             else {
-                Write-Warning 'No Docker with Linux containers: the generated tests were built, not run.'
+                Write-Warning 'No Docker with Linux containers and no TEST_POSTGRES: the generated tests were built, not run.'
             }
         }
     }

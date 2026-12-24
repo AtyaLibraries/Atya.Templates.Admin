@@ -57,6 +57,9 @@ public sealed class AppFixture : IAsyncLifetime
             builder.UseSetting("Admin:Bootstrap:Password", _password);
             builder.UseSetting("Admin:Email:Smtp:Host", "");
         });
+
+        // Start the app now. Test classes run in parallel; each would otherwise start its own copy on the same new database.
+        _ = _factory.Server;
     }
 
     /// <summary>A client signed in as the first administrator.</summary>
