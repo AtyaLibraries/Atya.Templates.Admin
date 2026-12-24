@@ -60,7 +60,7 @@ Then add the feed folder to the app's `nuget.config` (`<add key="atya-local" val
 ./template-smoke-test.ps1 -PackageSource ../../Atya.Admin/artifacts/packages -AtyaAdminVersion 0.0.0-local.1
 ```
 
-It packs the way the central publisher does, creates apps with and without tests (one with a hyphen and a dot in its name), and for each restores, builds with warnings as errors, checks that the sample migration matches the model and runs `atya-admin sql`. The generated tests run when Docker has Linux containers; otherwise they are only built.
+It packs the way the central publisher does, creates apps with and without tests (one with a hyphen and a dot in its name), and for each restores, builds with warnings as errors, checks that the sample migration matches the model and runs `atya-admin sql`. The generated tests run when Docker has Linux containers or `TEST_POSTGRES` names a server; otherwise they are only built.
 
 Without `-PackageSource` it uses nuget.org, and skips the build with a message while the Atya.Admin version is not published there. CI does the same: the `smoke-test` job is skipped until then.
 
