@@ -2,7 +2,7 @@
 
 `Atya.Templates.Admin` is the source repository of the `atya-admin` .NET template: a new ASP.NET Core 10 admin app on the [Atya.Admin](https://github.com/AtyaLibraries/Atya.Admin) packages.
 
-> **Preview.** The first version is `0.1.0-preview.1`. Atya.Admin and this template can change between previews. Neither is on nuget.org yet; until then see [Use a local feed](#use-a-local-feed).
+> **Preview.** The first version is `0.1.0-preview.1`. Atya.Admin and this template can change between previews. To try unreleased changes, see [Use a local feed](#use-a-local-feed).
 
 ## Create an app
 
